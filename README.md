@@ -1,164 +1,104 @@
  
-<h1 align="center">Hey 👋, I'm Snehit Desu</h1>
+<!-- ========================================== -->
+<!-- SNEHIT DESU | GITHUB PROFILE README        -->
+<!-- Original GitSkins layout                   -->
+<!-- Stock chart / $SNEHI section removed       -->
+<!-- ========================================== -->
 
-<h3 align="center">Full-Stack Developer | AI Engineer | Open Source Contributor</h3>
+<!-- ABOUT SECTION -->
 
-<p align="center">
-  <b>Building intelligent products, scalable applications and developer tools.</b>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="About Snehit Desu: B.Tech CSE student at SRM University AP, CGPA 9.2, building full-stack and AI-powered products." />
+</picture>
+
+<!-- PROJECT HOLDINGS -->
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="Snehit's GitHub projects and repository statistics" />
+</picture>
+
+<!-- PROJECT LINKS -->
+
+[RESTORA](https://github.com/snehitdesu/restora) · [LMS](https://github.com/snehitdesu/lms) · [AEGIS](https://github.com/snehitdesu/-aegis-frontend) · [ECHO AI](https://github.com/snehitdesu/echo-ai) · [ECHO](https://github.com/snehitdesu/echo-)
+
+<!-- TECHNOLOGY STACK -->
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="Snehit's programming languages and technology stack" />
+</picture>
+
+<!-- CONTRIBUTION HISTORY -->
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=light&v=2026-11-28" />
+  <img src="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="Snehit's GitHub contribution history, streak and yearly activity" />
+</picture>
 
 ---
 
-## 📌 About Me
+## Experience
 
-- 🎓 B.Tech Computer Science and Engineering student at SRM University AP.
-- 📊 Current CGPA: **9.2/10**.
-- 🚀 Building **RESTORA**, an end-to-end Restaurant & Hotel Operating System.
-- 🤖 Interested in AI Engineering, LLMs, RAG and autonomous agents.
-- 🔐 Interested in cybersecurity and AI red-teaming.
-- 🌱 Google Summer of Code (GSoC) Participant.
-- 💻 GirlScript Summer of Code (GSSoC) Contributor.
+**Solo Developer — RESTORA** · 2026
 
----
+- Built an end-to-end platform covering POS, KOT/KDS, inventory ledger, procurement (indent to PO to GRN to bill), recipe costing, CRM, reservations, finance and reporting.
+- Secured first real customer: a hotel accepted the solution.
+- Implemented RBAC, rate limiting, idempotent payment flows and audit logs.
 
-## 🚀 Featured Projects
+**Solo Developer — AEGIS** · 2026
 
-### RESTORA — Restaurant & Hotel Operating System
-- POS, KOT/KDS, inventory and procurement.
-- Recipe costing, CRM, reservations and finance.
-- RBAC, tenant isolation and security hardening.
-- Hybrid desktop and cloud architecture.
-
-[Repository](https://github.com/snehitdesu/restora)
-
-### AEGIS — Autonomous AI Red-Team Platform
-- Automated attack campaigns against AI agents.
-- Evidence-based vulnerability verification.
-- Attack chaining, automated retesting and security reporting.
+- Built a security engine that runs controlled attack campaigns on AI agents.
+- Verifies findings with evidence, chains attacks, retests fixes and generates reports.
+- Designed a backend-authoritative operator architecture.
 - Core engine covered by a 339-test automated suite.
 
-[Repository](https://github.com/snehitdesu/-aegis-frontend)
+**Solo Developer — ECHO** · 2026
 
-### ECHO — AI-Powered Classroom Quiz Platform
-- Real-time quizzes using Socket.IO.
-- RAG-based AI tutor using pgvector.
-- TOTP two-factor authentication.
-- AES-256-GCM encryption.
+- Built a Mentimeter/Kahoot-style platform with real-time live quizzes using Socket.IO.
+- Integrated a RAG-based AI tutor using pgvector.
+- Implemented TOTP 2FA with AES-256-GCM encryption.
 
-[Repository](https://github.com/snehitdesu/echo-ai)
+**Cognee Hackathon — DevSage** · 2026
 
-### DevSage — AI Code Auditing Agent
-- Local AI-powered code auditing.
-- Persistent knowledge-graph memory using Cognee.
-- Designed without paid external AI APIs.
+- Built a fully local code-audit agent with persistent knowledge-graph memory and no paid APIs.
 
-### Editly — AI Video Editor
-- Orchestrator and connector architecture.
-- Redis/BullMQ job processing.
-- Modular AI and media integrations.
+**In Development — Editly** · 2026
+
+- Architected an orchestrator and connector design with a Redis/BullMQ job queue so AI and media providers can be swapped without code changes.
+
+**Vibecraft Hackathon — FrictionSense AI** · 2026
+
+- Built an AI system that detects hidden friction behind procrastination, including clarity, scale, fear, energy and context.
 
 ---
 
-## 📊 GitHub Stats & Activity
+## Education
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.demolab.com/?user=snehitdesu&theme=github-dark-blue&hide_border=true" alt="GitHub streak statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=snehitdesu&bg_color=0d1117&color=E76F3C&line=22C55E&point=E76F3C&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
-</p>
+- B.Tech in Computer Science and Engineering — SRM University AP, Amaravati, Andhra Pradesh (2025 – Present).
+- CGPA: 9.2/10.
 
 ---
 
-## 🛠️ Languages & Tools
+## Projects
 
-### Programming Languages
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java"/>
-</p>
-
-### Frontend
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="48" height="48" alt="React"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS"/>
-</p>
-
-### Backend
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="48" height="48" alt="Express"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="48" height="48" alt="FastAPI"/>
-</p>
-
-### Databases
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="48" height="48" alt="SQLite"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="48" height="48" alt="Redis"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" width="48" height="48" alt="Prisma"/>
-</p>
-
-### AI & Machine Learning
-
-`LLMs` `RAG` `AI Agents` `LangChain` `Langflow` `Prompt Engineering` `Cognee`
-
-### DevOps & Cloud
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="48" height="48" alt="Docker"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="65" height="48" alt="AWS"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" height="48" alt="Git"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="48" height="48" alt="GitHub"/>
-</p>
+- **RESTORA — Restaurant & Hotel Operating System:** Built an end-to-end platform covering POS, KOT/KDS, inventory, procurement, recipe costing, CRM, reservations, finance and reporting.
+- **AEGIS — Autonomous AI Red-Team Platform:** Built a security engine for controlled AI-agent attack campaigns, evidence verification and automated retesting.
+- **ECHO — AI Classroom Quiz Platform:** Built real-time quizzes, a RAG-based AI tutor and secure authentication.
+- **DevSage — AI Code Auditing Agent:** Built a local code-audit agent with persistent knowledge-graph memory.
+- **Editly — AI Video Editor:** Architected a modular orchestrator and connector-based system.
+- **FrictionSense AI:** Built an AI productivity system that identifies procrastination blockers.
 
 ---
 
-## 🏆 Achievements & Open Source
-
-- Google Summer of Code — Participant.
-- GirlScript Summer of Code — Contributor.
-- Smart India Hackathon — Top 6 at college level.
-- Participated in multiple hackathons and collaborative development projects.
-
----
-
-## 🎓 Education
-
-**B.Tech — Computer Science and Engineering**
-
-SRM University AP  
-2025 – Present
-
-**CGPA: 9.2/10**
-
----
-
-## 🔗 Connect With Me
+<a href="https://github.com/snehitdesu">GitHub</a>
 
 <p align="center">
-  <a href="https://github.com/snehitdesu">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>BUILD. BREAK. IMPROVE. REPEAT.</b>
+  <sub>Profile maintained by Snehit Desu.</sub>
 </p>
 
 <p align="center">
-  <sub>Made by Snehit Desu</sub>
+  <sub>Stock dashboard sections powered by GitSkins.</sub>
 </p>
+
