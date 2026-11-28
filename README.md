@@ -184,3 +184,8 @@ SRM University AP, Amaravati, Andhra Pradesh
     <img src="https://raw.githubusercontent.com/snehitdesu/snehitdesu/output/tulkun/tulkun.gif" width="640" alt="snehitdesu's git-tulkun" />
   </a>
 </p>
+<p align="center">
+  <a href="https://github.com/PramudithaN/git-tulkun">
+    <img src="https://raw.githubusercontent.com/snehitdesu/snehitdesu/output/tulkun/tulkun.gif" width="640" alt="snehitdesu's git-tulkun" />
+  </a>
+</p>
