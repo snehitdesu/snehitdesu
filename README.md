@@ -9,7 +9,7 @@
 
 <p align="center">
   <img
-    src="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=dark&theme=autumn&v=2026-11-28"
+    
     width="100%"
     alt="Snehit Desu GitHub contribution stock chart"
   />
