@@ -1,109 +1,105 @@
 <div align="center">
 
-### ▲ COMPANY PROFILE
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=220&section=header&text=Snehit%20Desu&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=TypeScript%20Developer%20%C2%B7%20Solo%20Builder&descAlignY=58&descSize=20" alt="header" />
 
-# snehitdesu
-
-**TypeScript developer. Working on RESTORA right now.**
-
-`0 followers` · `17 repositories` · `★ 1 stars`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2CB67D&center=true&vCenter=true&width=750&lines=Working+on+RESTORA+right+now;Building+AI+products+as+a+solo+developer;Restaurant+%C2%B7+Security+%C2%B7+Education+%C2%B7+AI" alt="typing" />
 
 </div>
 
----
-
-### ▲ HOLDINGS
-
-| Ticker | Repo | Stars | Status |
-|:--|:--|:--:|:--|
-| **AHARO** | `aharoas` | ★ 1 | ▼ quiet |
-| **LMS** | `lms` | ★ 0 | ▲ active |
-| **RESTO** | `restora` | ★ 0 | ▲ active |
-| **AEGIS** | `-aegis-frontend` | ★ 0 | ▼ quiet |
-| **ECHOA** | `echo-ai` | ★ 0 | ▼ quiet |
-| **ECHO** | `echo-` | ★ 0 | ▼ quiet |
-
-**Sectors:** [RESTORA](#) · [LMS](#) · [AEGIS](#) · [ECHO AI](#) · [ECHO](#)
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/BullMQ-EF4444?style=for-the-badge" />
+</p>
 
 ---
 
-### ▲ SECTOR ALLOCATION
+<h3 align="center">▲ Featured Deployments</h3>
 
-```text
-TypeScript  ████████████████████████████████████████████████░░  95%
-JavaScript  ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  3%
-CSS         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  2%
-```
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=snehitdesu&layout=compact&hide_border=true&theme=midnight-purple)
+**🍽️ RESTORA — Restaurant & Hotel OS**
+- End-to-end platform: POS, KOT/KDS, inventory ledger, procurement (indent → PO → GRN → bill), recipe costing, CRM, reservations, finance and reporting.
+- First real customer: a hotel accepted the solution.
+- RBAC, rate limiting, idempotent payments, audit logs.
 
----
+  </td>
+    <td width="50%" valign="top">
 
-### ▲ VOLUME · 26 WEEKS
+**🛡️ AEGIS — Autonomous AI Red-Team Platform**
+- Runs controlled attack campaigns on AI agents.
+- Verifies findings with evidence, chains attacks, retests fixes, generates reports.
+- Backend-authoritative operator architecture.
+- Core engine covered by a 339-test suite.
 
-![Contribution graph](https://ghchart.rshah.org/snehitdesu)
+  </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
-```text
-UP DAYS IN A ROW   1 day
-BEST RUN           10 days
-VOLUME THIS YEAR   382
-```
+**🎓 ECHO — AI Classroom Quiz Platform**
+- Real-time live quizzes (Mentimeter/Kahoot-style) with Socket.IO.
+- RAG-based AI tutor using pgvector.
+- TOTP 2FA with AES-256-GCM encryption.
 
----
+  </td>
+    <td width="50%" valign="top">
 
-### ▲ EXPERIENCE
+**🧠 DevSage — AI Code Auditing Agent**
+- Fully local code-audit agent with persistent knowledge-graph memory.
+- No paid APIs.
 
-**Solo Developer — RESTORA · 2026**
-- Built an end-to-end platform covering POS, KOT/KDS, inventory ledger, procurement (indent → PO → GRN → bill), recipe costing, CRM, reservations, finance and reporting.
-- Secured first real customer: a hotel accepted the solution.
-- Implemented RBAC, rate limiting, idempotent payment flows and audit logs.
+**🎬 Editly — AI Video Editor *(in development)***
+- Orchestrator and connector design with a Redis/BullMQ job queue, so AI and media providers swap without code changes.
 
-**Solo Developer — AEGIS · 2026**
-- Built a security engine that runs controlled attack campaigns on AI agents.
-- Verifies findings with evidence, chains attacks, retests fixes and generates reports.
-- Designed a backend-authoritative operator architecture.
-- Core engine covered by a 339-test automated suite.
+  </td>
+  </tr>
+</table>
 
-**Solo Developer — ECHO · 2026**
-- Built a Mentimeter/Kahoot-style platform with real-time live quizzes using Socket.IO.
-- Integrated a RAG-based AI tutor using pgvector.
-- Implemented TOTP 2FA with AES-256-GCM encryption.
+<h3 align="center">▲ Also Built</h3>
 
-**Cognee Hackathon — DevSage · 2026**
-- Built a fully local code-audit agent with persistent knowledge-graph memory and no paid APIs.
-
-**In Development — Editly · 2026**
-- Architected an orchestrator and connector design with a Redis/BullMQ job queue so AI and media providers can be swapped without code changes.
-
-**Vibecraft Hackathon — FrictionSense AI · 2026**
-- Built an AI system that detects hidden friction behind procrastination, including clarity, scale, fear, energy and context.
-
----
-
-### ▲ EDUCATION
-
-- **B.Tech in Computer Science and Engineering**: SRM University AP, Amaravati, Andhra Pradesh (2025 – Present)
-- **CGPA:** 9.2/10
+<p align="center">
+  <b>FrictionSense AI</b> — an AI system that detects hidden friction behind procrastination (clarity, scale, fear, energy, context).
+</p>
 
 ---
 
-### ▲ PROJECTS
+<h3 align="center">▲ Stats & Activity</h3>
 
-- **RESTORA:** Restaurant & Hotel Operating System
-- **AEGIS:** Autonomous AI Red-Team Platform
-- **ECHO:** AI Classroom Quiz Platform
-- **DevSage:** AI Code Auditing Agent
-- **Editly:** AI Video Editor
-- **FrictionSense AI:** AI productivity system that identifies procrastination blockers
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=snehitdesu&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehitdesu&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2CB67D/snehitdesu" alt="contribution graph" />
+</p>
+
+---
+
+<h3 align="center">▲ Education</h3>
+
+<p align="center">
+  <b>B.Tech in Computer Science and Engineering</b> · SRM University AP, Amaravati<br/>
+  2025 – Present · CGPA <b>9.2/10</b>
+</p>
 
 ---
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-snehitdesu-181717?logo=github)](https://github.com/snehitdesu)
+<h3>▲ Connect</h3>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=snehitdesu&show_icons=true&hide_border=true&theme=midnight-purple)
+<a href="https://github.com/snehitdesu"><img src="https://img.shields.io/badge/GitHub-snehitdesu-181717?style=for-the-badge&logo=github" /></a>
 
-<sub>Profile maintained by Snehit Desu · Stock dashboard style</sub>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=120&section=footer" alt="footer" />
 
 </div>
