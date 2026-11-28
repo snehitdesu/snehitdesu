@@ -1,190 +1,180 @@
+ 
+<!-- ============================================ -->
+<!-- SNEHIT DESU | GITHUB PROFILE README           -->
+<!-- CUSTOM STOCK DASHBOARD | NO GITSKINS          -->
+<!-- ============================================ -->
 
-<!-- =========================================== -->
-<!-- SNEHIT DESU | GITHUB STOCK PROFILE           -->
-<!-- DARK CHARCOAL + TERRACOTTA                  -->
-<!-- NO GITSKINS CLICK REDIRECTS                 -->
-<!-- =========================================== -->
+<div align="center">
 
-<!-- STOCK CHART: NOT WRAPPED IN AN ANCHOR -->
+# $SNEHIT
 
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=light&v=2026-11-28"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=dark&v=2026-11-28"
-    width="100%"
-    alt="Snehit Desu GitHub contribution stock chart"
-  />
-</picture>
+### SNEHIT DESU
 
-<sub>Not financial advice: the price represents my GitHub contributions in the last 30 days.</sub>
+**FULL-STACK DEVELOPER · AI ENGINEER · OPEN SOURCE CONTRIBUTOR**
 
-<!-- ABOUT SECTION -->
+<img src="https://img.shields.io/badge/SECTOR-TYPESCRIPT-E76F3C?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%26%20FULL%20STACK-212121?style=for-the-badge" />
 
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=light&v=2026-11-28"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=dark&v=2026-11-28"
-    width="100%"
-    alt="About Snehit Desu: B.Tech CSE student at SRM University AP, CGPA 9.2, full-stack developer and AI engineer."
-  />
-</picture>
+**snehitdesu · GitHub · price = contributions in the last 30 days**
 
-<!-- PROJECT STOCK LIST -->
+</div>
 
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=light&v=2026-11-28"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=dark&v=2026-11-28"
-    width="100%"
-    alt="Snehit's GitHub projects and repository statistics"
-  />
-</picture>
+---
 
-<!-- GITHUB PROJECT LINKS -->
+## CONTRIBUTION PERFORMANCE
 
 <p align="center">
-  <a href="https://github.com/snehitdesu/aharoas">AHAROAS</a> ·
-  <a href="https://github.com/snehitdesu/lms">LMS</a> ·
-  <a href="https://github.com/snehitdesu/restora">RESTORA</a> ·
-  <a href="https://github.com/snehitdesu/-aegis-frontend">AEGIS</a> ·
-  <a href="https://github.com/snehitdesu/echo-ai">ECHO AI</a> ·
-  <a href="https://github.com/snehitdesu/echo-">ECHO</a>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=snehitdesu&bg_color=0d1117&color=E76F3C&line=22C55E&point=E76F3C&area=true&hide_border=true"
+    width="100%"
+    alt="Snehit's GitHub contribution activity"
+  />
 </p>
 
-<!-- TECHNOLOGY STACK -->
+---
 
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=light&v=2026-11-28"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=dark&v=2026-11-28"
-    width="100%"
-    alt="Snehit's programming languages and technology stack"
-  />
-</picture>
+## HOLDINGS · FEATURED PROJECTS
 
-<!-- CONTRIBUTION HISTORY -->
-
-<picture>
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=light&v=2026-11-28"
-  />
-  <img
-    src="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=dark&v=2026-11-28"
-    width="100%"
-    alt="Snehit's GitHub contribution history, streak and yearly activity"
-  />
-</picture>
+| Ticker | Repository | Description |
+|:---|:---|:---|
+| RESTO | [RESTORA](https://github.com/snehitdesu/restora) | Restaurant Operating System |
+| AEGIS | [AEGIS](https://github.com/snehitdesu/-aegis-frontend) | Autonomous AI Red-Team Platform |
+| ECHO | [ECHO AI](https://github.com/snehitdesu/echo-ai) | AI Classroom Quiz Platform |
+| LMS | [LMS](https://github.com/snehitdesu/lms) | Learning Management System |
+| DEV | [DevSage](https://github.com/snehitdesu) | AI Code Auditing Agent |
 
 ---
 
-# SNEHIT DESU
+## ABOUT SNEHIT
 
-**Full-Stack Developer | AI Engineer | Open Source Contributor**
+I'm **Snehit Desu**, a Computer Science and Engineering student at SRM University AP.
 
-B.Tech Computer Science and Engineering student at SRM University AP.
+I build full-stack applications, AI-powered platforms, autonomous agents and developer tools.
 
-I build AI-powered products, full-stack applications, autonomous agents and developer tools.
-
-- CGPA: **9.2/10**
-- Google Summer of Code — Participant
-- GirlScript Summer of Code — Contributor
-- Smart India Hackathon — Top 6 at college level
+- B.Tech Computer Science and Engineering.
+- SRM University AP, Amaravati.
+- CGPA: **9.2/10**.
+- Google Summer of Code — Participant.
+- GirlScript Summer of Code — Contributor.
+- Interested in AI engineering, cybersecurity, backend systems and open source.
 
 ---
 
-# EXPERIENCE
+## EXPERIENCE & PROJECTS
 
-### RESTORA — Restaurant & Hotel Operating System
+### 01 · RESTORA
+**Restaurant & Hotel Operating System**
+
 *Solo Developer · 2026*
 
 - Building an end-to-end restaurant operating system.
-- POS, KOT/KDS, inventory and procurement.
+- POS, KOT/KDS and order management.
+- Inventory management and intelligent stock replenishment.
+- Procurement: Indent → PO → GRN → Bill → Vendor Payment.
 - Recipe costing, CRM and reservations.
-- Finance, analytics and reporting.
-- Procurement workflow: Indent → PO → GRN → Bill → Vendor Payment.
-- Role-based access control, tenant isolation and security hardening.
+- Finance, reporting and analytics.
+- RBAC, tenant isolation and security hardening.
 - Hybrid desktop and cloud architecture.
 - Secured a hotel as the first customer.
 
-**Technologies:** TypeScript, Next.js, React, Prisma, PostgreSQL, Python.
+**Stack:** TypeScript, Next.js, React, Prisma, PostgreSQL, Python.
 
-### AEGIS — Autonomous AI Red-Team Platform
+[VIEW PROJECT →](https://github.com/snehitdesu/restora)
+
+### 02 · AEGIS
+**Autonomous AI Red-Team Platform**
+
 *Solo Developer · 2026*
 
-- Developed an AI security engine for controlled attack campaigns.
+- Built an AI security engine for controlled attack campaigns.
 - Attack chaining and evidence-based vulnerability verification.
 - Automated retesting and security reporting.
 - Backend-authoritative operator architecture.
 - Core engine covered by a 339-test automated suite.
 
-### ECHO — AI-Powered Classroom Quiz Platform
+**Focus:** AI Security, LLM Security, Backend Engineering.
+
+[VIEW PROJECT →](https://github.com/snehitdesu/-aegis-frontend)
+
+### 03 · ECHO
+**AI-Powered Classroom Quiz Platform**
+
 *Solo Developer · 2026*
 
-- Built a real-time classroom quiz platform.
+- Built a real-time classroom quiz platform inspired by Kahoot and Mentimeter.
 - Socket.IO-based live quizzes.
 - RAG-based AI tutor using pgvector.
 - TOTP two-factor authentication.
 - AES-256-GCM encryption.
 
-### DevSage — AI Code Auditing Agent
+**Stack:** React, Node.js, Socket.IO, PostgreSQL, pgvector.
+
+[VIEW PROJECT →](https://github.com/snehitdesu/echo-ai)
+
+### 04 · DevSage
+**AI Code Auditing Agent**
+
 *Cognee Hackathon · 2026*
 
-- Developed a local AI code auditing agent.
-- Integrated persistent knowledge-graph memory.
-- Designed without paid external AI APIs.
+- Built a local AI-powered code auditing agent.
+- Integrated persistent knowledge-graph memory using Cognee.
+- Designed to operate without paid external AI APIs.
 
-### Editly — AI Video Editor
+### 05 · Editly
+**AI Video Editor**
+
 *In Development · 2026*
 
 - Architected an orchestrator and connector-based architecture.
 - Redis/BullMQ job processing.
 - Modular AI and media provider integrations.
 
-### FrictionSense AI
+### 06 · FrictionSense AI
+**AI Productivity System**
+
 *Vibecraft Hackathon · 2026*
 
-- Developed an AI productivity system.
-- Identifies procrastination blockers such as clarity, scale, fear, energy and context.
+- Built an AI system to identify hidden causes of procrastination.
+- Analyzes clarity, scale, fear, energy and context blockers.
 - Adapts tasks according to identified friction.
 
 ---
 
-# TECHNICAL SKILLS
+## TECHNICAL STACK
 
-**Languages:** TypeScript, JavaScript, Python, SQL
+**LANGUAGES**
 
-**Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
+`TypeScript` `JavaScript` `Python` `SQL`
 
-**Backend:** Node.js, FastAPI, REST APIs
+**FRONTEND**
 
-**Databases:** PostgreSQL, SQLite, MongoDB, Prisma, pgvector
+`React` `Next.js` `HTML` `CSS` `Tailwind CSS`
 
-**AI & ML:** LLMs, RAG, AI Agents, LangChain, Prompt Engineering
+**BACKEND**
 
-**Cloud & DevOps:** Docker, AWS, Redis, BullMQ
+`Node.js` `FastAPI` `REST APIs`
 
-**Security:** RBAC, TOTP, AES-256-GCM, Rate Limiting, AI Red Teaming
+**DATABASES**
 
-**Tools:** Git, GitHub, VS Code
+`PostgreSQL` `SQLite` `MongoDB` `Prisma` `pgvector`
+
+**AI ENGINEERING**
+
+`LLMs` `RAG` `AI Agents` `LangChain` `Prompt Engineering`
+
+**INFRASTRUCTURE**
+
+`Docker` `AWS` `Redis` `BullMQ` `Git` `GitHub`
+
+**SECURITY**
+
+`RBAC` `TOTP` `AES-256-GCM` `Rate Limiting` `AI Red Teaming`
 
 ---
 
-# EDUCATION
+## EDUCATION
 
-**B.Tech — Computer Science and Engineering**
+**B.Tech · Computer Science and Engineering**
 
 SRM University AP  
 Amaravati, Andhra Pradesh
@@ -195,7 +185,7 @@ Amaravati, Andhra Pradesh
 
 ---
 
-# OPEN SOURCE & ACHIEVEMENTS
+## OPEN SOURCE & ACHIEVEMENTS
 
 - Google Summer of Code — Participant.
 - GirlScript Summer of Code — Contributor.
@@ -204,19 +194,18 @@ Amaravati, Andhra Pradesh
 
 ---
 
-# CONNECT
+## CONNECT
 
-<p align="center">
-  <a href="https://github.com/snehitdesu">
-    <img src="https://img.shields.io/badge/GitHub-SNEHIT-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>BUILD. BREAK. IMPROVE. REPEAT.</b>
-</p>
+<a href="https://github.com/snehitdesu">
+  <img src="https://img.shields.io/badge/GITHUB-SNEHIT-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<p align="center">
-  <sub>Designed and maintained by Snehit Desu.</sub>
-</p>
+<br/><br/>
 
+**BUILD. BREAK. IMPROVE. REPEAT.**
+
+*Designed and maintained by Snehit Desu.*
+
+</div>
