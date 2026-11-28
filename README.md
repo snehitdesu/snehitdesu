@@ -1,26 +1,67 @@
-# 💫 About Me:
-I like building real things with code, not just learning theory.<br>I enjoy working with AI, web apps, and solving problems step by step.<br>Always trying new ideas, learning fast, and improving every day
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=snehitdesu"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=dark&v=2026-11-11" width="100%" alt="Snehit Desu's GitHub profile as a stock chart" />
+</picture></a>
 
+<sub>Not financial advice: the price is my contributions in the last 30 days.</sub>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/snehittttttttt) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/snehit desu) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:snehitdesu0755@gmail.com) 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=dark&v=2026-11-11" width="100%" alt="About Snehit Desu: B.Tech CSE student at SRM University AP (CGPA 9.143) who builds and ships full-stack AI products. Built Aharos, a restaurant operating system that a hotel has accepted as its first customer. Experienced with Next.js, React, TypeScript, Node.js, FastAPI, PostgreSQL and LLM/RAG/agent applications. Strong in DSA; 2-star on CodeChef" />
+</picture>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=snehitdesu&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=snehitdesu&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=snehitdesu&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=dark&v=2026-11-11" width="100%" alt="Snehit Desu's projects by stars" />
+</picture>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=snehitdesu&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[aharoas](https://github.com/snehitdesu/aharoas) · [lms](https://github.com/snehitdesu/lms) · [restora](https://github.com/snehitdesu/restora) · [-aegis-frontend](https://github.com/snehitdesu/-aegis-frontend) · [echo-ai](https://github.com/snehitdesu/echo-ai) · [echo-](https://github.com/snehitdesu/echo-)
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, JavaScript, CSS, HTML, PLpgSQL, Batchfile" />
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=snehitdesu&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<a href="https://github.com/snehitdesu">GitHub</a>
 
----
-[![](https://visitcount.itsvg.in/api?id=snehitdesu&icon=0&color=0)](https://visitcount.itsvg.in)
+<sub>Stock Ticker · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=snehitdesu">GitSkins</a></sub>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Experience
+
+**Solo Developer** · 2026
+- Built an end-to-end platform covering POS, KOT/KDS, inventory ledger, procurement (indent to PO to GRN to bill), recipe costing, CRM, reservations, finance and reporting with multi-outlet RBAC.
+- Secured first real customer: a hotel accepted the solution.
+- Hardened with RBAC, rate limiting, idempotent payment flows and audit logs; covered by automated tests and a full manual QA pass.
+
+**Solo Developer** · 2026
+- Built a security engine that runs controlled attack campaigns on AI agents, verifies findings with evidence, chains attacks, retests fixes and generates reports.
+- Designed a backend-authoritative operator architecture; core engine covered by a 339-test automated suite.
+
+**Solo Developer** · 2026
+- Built a Mentimeter/Kahoot-style platform with real-time live quizzes (Socket.IO), a RAG-based AI tutor (pgvector) and TOTP 2FA with AES-256-GCM encryption.
+
+**Cognee Hackathon — AI Code Auditing Agent** · 2026
+- Built a fully local code-audit agent with persistent knowledge-graph memory and no paid APIs.
+
+**In Development** · 2026
+- Architected an orchestrator + connector design with a Redis/BullMQ job queue so AI and media providers can be swapped without code changes.
+
+**Vibecraft Hackathon** · 2026
+- Built FrictionSense AI, which detects the hidden friction behind procrastination (clarity, scale, fear, energy, context) and adapts tasks to the blocker.
+
+**Education**
+
+- B.Tech in Computer Science and Engineering — SRM University AP, Amaravati, Andhra Pradesh (2025 – Present)
+
+**Projects**
+
+- **Aharos - Restaurant &amp; Hotel Operating System** — Built an end-to-end platform covering POS, KOT/KDS, inventory ledger, procurement (indent to PO to GRN to bill), recipe costing, CRM, reservations, finance and reporting with multi-outlet RBAC. Secured first real custome
+- **AEGIS - Autonomous AI Red-Team Platform** — Built a security engine that runs controlled attack campaigns on AI agents, verifies findings with evidence, chains attacks, retests fixes and generates reports. Designed a backend-authoritative operator architecture; co
+- **ECHO - AI Classroom Quiz Platform** — Built a Mentimeter/Kahoot-style platform with real-time live quizzes (Socket.IO), a RAG-based AI tutor (pgvector) and TOTP 2FA with AES-256-GCM encryption.
+- **DevSage - AI Code Auditing Agent** — Built a fully local code-audit agent with persistent knowledge-graph memory and no paid APIs.
+- **Editly - AI Video Editor** — Architected an orchestrator + connector design with a Redis/BullMQ job queue so AI and media providers can be swapped without code changes.
