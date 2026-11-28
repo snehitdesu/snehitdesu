@@ -6,8 +6,7 @@
 
 <!-- STOCK TICKER HEADER -->
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=snehitdesu">
-  <picture>
+
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=light&v=2026-11-28" />
     <img src="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="Snehit's GitHub contribution stock chart" />
   </picture>
