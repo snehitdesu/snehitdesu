@@ -179,3 +179,8 @@ SRM University AP, Amaravati, Andhra Pradesh
 <p align="center">
   <sub>Stock Ticker · Powered by <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=snehitdesu">GitSkins</a></sub>
 </p>
+<p align="center">
+  <a href="https://github.com/PramudithaN/git-tulkun">
+    <img src="https://raw.githubusercontent.com/snehitdesu/snehitdesu/output/tulkun/tulkun.gif" width="640" alt="snehitdesu's git-tulkun" />
+  </a>
+</p>
