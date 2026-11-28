@@ -1,180 +1,188 @@
 
-<!-- ========================================== -->
-<!-- SNEHIT DESU | GITHUB PROFILE                -->
-<!-- MINIMAL BLACK & CHARCOAL DEVELOPER THEME    -->
-<!-- NO GITSKINS | NO EXTERNAL PROFILE WIDGETS   -->
-<!-- ========================================== -->
+<!-- =========================================== -->
+<!-- SNEHIT DESU | GITHUB STOCK PROFILE           -->
+<!-- DARK CHARCOAL + TERRACOTTA                  -->
+<!-- NO GITSKINS CLICK REDIRECTS                 -->
+<!-- =========================================== -->
 
-<h1 align="center">SNEHIT DESU</h1>
+<!-- STOCK CHART: NOT WRAPPED IN AN ANCHOR -->
 
-<h3 align="center">
-  Full-Stack Developer · AI Engineer · Open Source Contributor
-</h3>
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=light&v=2026-11-28"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/stock-chart?username=snehitdesu&mode=dark&v=2026-11-28"
+    width="100%"
+    alt="Snehit Desu GitHub contribution stock chart"
+  />
+</picture>
+
+<sub>Not financial advice: the price represents my GitHub contributions in the last 30 days.</sub>
+
+<!-- ABOUT SECTION -->
+
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=light&v=2026-11-28"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=dark&v=2026-11-28"
+    width="100%"
+    alt="About Snehit Desu: B.Tech CSE student at SRM University AP, CGPA 9.2, full-stack developer and AI engineer."
+  />
+</picture>
+
+<!-- PROJECT STOCK LIST -->
+
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=light&v=2026-11-28"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=dark&v=2026-11-28"
+    width="100%"
+    alt="Snehit's GitHub projects and repository statistics"
+  />
+</picture>
+
+<!-- GITHUB PROJECT LINKS -->
 
 <p align="center">
-  Building intelligent products, developer tools and real-world software.
+  <a href="https://github.com/snehitdesu/aharoas">AHAROAS</a> ·
+  <a href="https://github.com/snehitdesu/lms">LMS</a> ·
+  <a href="https://github.com/snehitdesu/restora">RESTORA</a> ·
+  <a href="https://github.com/snehitdesu/-aegis-frontend">AEGIS</a> ·
+  <a href="https://github.com/snehitdesu/echo-ai">ECHO AI</a> ·
+  <a href="https://github.com/snehitdesu/echo-">ECHO</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/snehitdesu">
-    <img src="https://img.shields.io/badge/GitHub-SNEHIT-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20FULL%20STACK-262626?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OPEN%20SOURCE-CONTRIBUTOR-262626?style=for-the-badge" />
-</p>
+<!-- TECHNOLOGY STACK -->
+
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=light&v=2026-11-28"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=dark&v=2026-11-28"
+    width="100%"
+    alt="Snehit's programming languages and technology stack"
+  />
+</picture>
+
+<!-- CONTRIBUTION HISTORY -->
+
+<picture>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=light&v=2026-11-28"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=dark&v=2026-11-28"
+    width="100%"
+    alt="Snehit's GitHub contribution history, streak and yearly activity"
+  />
+</picture>
 
 ---
 
-## About Me
+# SNEHIT DESU
 
-I'm **Snehit Desu**, a Computer Science and Engineering student at SRM University AP.
+**Full-Stack Developer | AI Engineer | Open Source Contributor**
 
-I enjoy building full-stack applications, AI-powered platforms, autonomous agents and developer tools.
+B.Tech Computer Science and Engineering student at SRM University AP.
 
-- B.Tech Computer Science and Engineering.
-- SRM University AP, Amaravati.
-- CGPA: **9.2/10**.
-- Google Summer of Code (GSoC) participant.
-- GirlScript Summer of Code contributor.
-- Interested in AI engineering, cybersecurity, backend systems and open source.
+I build AI-powered products, full-stack applications, autonomous agents and developer tools.
+
+- CGPA: **9.2/10**
+- Google Summer of Code — Participant
+- GirlScript Summer of Code — Contributor
+- Smart India Hackathon — Top 6 at college level
 
 ---
 
-## Featured Projects
+# EXPERIENCE
 
-### 01. RESTORA
-**Restaurant & Hotel Operating System**
+### RESTORA — Restaurant & Hotel Operating System
+*Solo Developer · 2026*
 
-An end-to-end restaurant management platform designed to simplify restaurant operations.
-
-- POS, KOT/KDS and order management.
-- Inventory management and intelligent stock replenishment.
-- Procurement: Indent → PO → GRN → Bill → Vendor Payment.
+- Building an end-to-end restaurant operating system.
+- POS, KOT/KDS, inventory and procurement.
 - Recipe costing, CRM and reservations.
-- Finance, reporting and analytics.
-- Role-based access control and tenant isolation.
+- Finance, analytics and reporting.
+- Procurement workflow: Indent → PO → GRN → Bill → Vendor Payment.
+- Role-based access control, tenant isolation and security hardening.
 - Hybrid desktop and cloud architecture.
+- Secured a hotel as the first customer.
 
-**Stack:** TypeScript, Next.js, React, Prisma, PostgreSQL, Python.
+**Technologies:** TypeScript, Next.js, React, Prisma, PostgreSQL, Python.
 
-[View RESTORA Repository](https://github.com/snehitdesu/restora)
+### AEGIS — Autonomous AI Red-Team Platform
+*Solo Developer · 2026*
 
-### 02. AEGIS
-**Autonomous AI Red-Team Platform**
-
-An AI security engine designed to test and audit AI agents.
-
-- Controlled attack campaigns.
-- Automated attack chaining.
-- Evidence-based vulnerability verification.
-- Automated retesting and security reports.
+- Developed an AI security engine for controlled attack campaigns.
+- Attack chaining and evidence-based vulnerability verification.
+- Automated retesting and security reporting.
 - Backend-authoritative operator architecture.
 - Core engine covered by a 339-test automated suite.
 
-**Focus:** AI Security, LLM Security, Backend Engineering.
+### ECHO — AI-Powered Classroom Quiz Platform
+*Solo Developer · 2026*
 
-[View AEGIS Repository](https://github.com/snehitdesu/-aegis-frontend)
-
-### 03. ECHO
-**AI-Powered Classroom Quiz Platform**
-
-A real-time interactive classroom platform inspired by Kahoot and Mentimeter.
-
-- Live quizzes using Socket.IO.
+- Built a real-time classroom quiz platform.
+- Socket.IO-based live quizzes.
 - RAG-based AI tutor using pgvector.
 - TOTP two-factor authentication.
 - AES-256-GCM encryption.
 
-**Stack:** React, Node.js, Socket.IO, PostgreSQL, pgvector.
+### DevSage — AI Code Auditing Agent
+*Cognee Hackathon · 2026*
 
-[View ECHO Repository](https://github.com/snehitdesu/echo-ai)
-
-### 04. DevSage
-**AI Code Auditing Agent**
-
-A local AI-powered code auditing agent.
-
-- Persistent knowledge-graph memory.
-- Built using Cognee.
-- Local-first architecture.
+- Developed a local AI code auditing agent.
+- Integrated persistent knowledge-graph memory.
 - Designed without paid external AI APIs.
 
-### 05. Editly
-**AI Video Editor**
+### Editly — AI Video Editor
+*In Development · 2026*
 
-An AI-powered video editing platform under development.
-
-- Orchestrator and connector architecture.
+- Architected an orchestrator and connector-based architecture.
 - Redis/BullMQ job processing.
 - Modular AI and media provider integrations.
 
-### 06. FrictionSense AI
-**AI Productivity Assistant**
+### FrictionSense AI
+*Vibecraft Hackathon · 2026*
 
-An AI system designed to identify hidden causes of procrastination.
-
-- Detects clarity, scale, fear, energy and context blockers.
+- Developed an AI productivity system.
+- Identifies procrastination blockers such as clarity, scale, fear, energy and context.
 - Adapts tasks according to identified friction.
-- Developed during Vibecraft Hackathon.
 
 ---
 
-## Experience
+# TECHNICAL SKILLS
 
-**Solo Developer — RESTORA** | 2026
+**Languages:** TypeScript, JavaScript, Python, SQL
 
-- Designed and developed a comprehensive restaurant operating system.
-- Built operational workflows across inventory, procurement, billing and finance.
-- Secured a hotel as the first customer.
+**Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
 
-**Solo Developer — AEGIS** | 2026
+**Backend:** Node.js, FastAPI, REST APIs
 
-- Developed an autonomous AI security testing engine.
-- Implemented evidence-based vulnerability verification and attack orchestration.
+**Databases:** PostgreSQL, SQLite, MongoDB, Prisma, pgvector
 
-**Solo Developer — ECHO** | 2026
+**AI & ML:** LLMs, RAG, AI Agents, LangChain, Prompt Engineering
 
-- Developed real-time classroom quizzes and an AI-powered learning assistant.
+**Cloud & DevOps:** Docker, AWS, Redis, BullMQ
 
-**Hackathon Developer — DevSage** | 2026
+**Security:** RBAC, TOTP, AES-256-GCM, Rate Limiting, AI Red Teaming
 
-- Built a local AI code auditing agent with persistent knowledge-graph memory.
+**Tools:** Git, GitHub, VS Code
 
 ---
 
-## Technical Skills
-
-**Programming Languages**
-
-`TypeScript` `JavaScript` `Python` `SQL`
-
-**Frontend Development**
-
-`React` `Next.js` `HTML` `CSS` `Tailwind CSS`
-
-**Backend Development**
-
-`Node.js` `FastAPI` `REST APIs`
-
-**Databases**
-
-`PostgreSQL` `SQLite` `MongoDB` `Prisma` `pgvector`
-
-**AI & Machine Learning**
-
-`LLMs` `RAG` `AI Agents` `LangChain` `Prompt Engineering`
-
-**Cloud & DevOps**
-
-`Docker` `AWS` `Redis` `BullMQ` `Git` `GitHub`
-
-**Security**
-
-`RBAC` `TOTP` `AES-256-GCM` `Rate Limiting` `AI Red Teaming`
-
----
-
-## Education
+# EDUCATION
 
 **B.Tech — Computer Science and Engineering**
 
@@ -187,7 +195,7 @@ Amaravati, Andhra Pradesh
 
 ---
 
-## Open Source & Achievements
+# OPEN SOURCE & ACHIEVEMENTS
 
 - Google Summer of Code — Participant.
 - GirlScript Summer of Code — Contributor.
@@ -196,24 +204,11 @@ Amaravati, Andhra Pradesh
 
 ---
 
-## GitHub Repositories
-
-| Project | Repository |
-|---|---|
-| RESTORA | [restora](https://github.com/snehitdesu/restora) |
-| AHAROAS | [aharoas](https://github.com/snehitdesu/aharoas) |
-| LMS | [lms](https://github.com/snehitdesu/lms) |
-| AEGIS | [-aegis-frontend](https://github.com/snehitdesu/-aegis-frontend) |
-| ECHO AI | [echo-ai](https://github.com/snehitdesu/echo-ai) |
-| ECHO | [echo-](https://github.com/snehitdesu/echo-) |
-
----
-
-## Connect
+# CONNECT
 
 <p align="center">
   <a href="https://github.com/snehitdesu">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-SNEHIT-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -224,3 +219,4 @@ Amaravati, Andhra Pradesh
 <p align="center">
   <sub>Designed and maintained by Snehit Desu.</sub>
 </p>
+
