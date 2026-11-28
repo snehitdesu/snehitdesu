@@ -92,14 +92,5 @@
 
 ---
 
-<div align="center">
 
-<h3>▲ Connect</h3>
 
-<a href="https://github.com/snehitdesu"><img src="https://img.shields.io/badge/GitHub-snehitdesu-181717?style=for-the-badge&logo=github" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=120&section=footer" alt="footer" />
-
-</div>
