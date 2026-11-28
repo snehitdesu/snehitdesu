@@ -1,104 +1,109 @@
- 
-<!-- ========================================== -->
-<!-- SNEHIT DESU | GITHUB PROFILE README        -->
-<!-- Original GitSkins layout                   -->
-<!-- Stock chart / $SNEHI section removed       -->
-<!-- ========================================== -->
+<div align="center">
 
-<!-- ABOUT SECTION -->
+### ▲ COMPANY PROFILE
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/stock-about?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="About Snehit Desu: B.Tech CSE student at SRM University AP, CGPA 9.2, building full-stack and AI-powered products." />
-</picture>
+# snehitdesu
 
-<!-- PROJECT HOLDINGS -->
+**TypeScript developer. Working on RESTORA right now.**
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/stock-list?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="Snehit's GitHub projects and repository statistics" />
-</picture>
+`0 followers` · `17 repositories` · `★ 1 stars`
 
-<!-- PROJECT LINKS -->
-
-[RESTORA](https://github.com/snehitdesu/restora) · [LMS](https://github.com/snehitdesu/lms) · [AEGIS](https://github.com/snehitdesu/-aegis-frontend) · [ECHO AI](https://github.com/snehitdesu/echo-ai) · [ECHO](https://github.com/snehitdesu/echo-)
-
-<!-- TECHNOLOGY STACK -->
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/stock-stack?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="Snehit's programming languages and technology stack" />
-</picture>
-
-<!-- CONTRIBUTION HISTORY -->
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=light&v=2026-11-28" />
-  <img src="https://www.gitskins.com/api/section/stock-log?username=snehitdesu&mode=dark&v=2026-11-28" width="100%" alt="Snehit's GitHub contribution history, streak and yearly activity" />
-</picture>
+</div>
 
 ---
 
-## Experience
+### ▲ HOLDINGS
 
-**Solo Developer — RESTORA** · 2026
+| Ticker | Repo | Stars | Status |
+|:--|:--|:--:|:--|
+| **AHARO** | `aharoas` | ★ 1 | ▼ quiet |
+| **LMS** | `lms` | ★ 0 | ▲ active |
+| **RESTO** | `restora` | ★ 0 | ▲ active |
+| **AEGIS** | `-aegis-frontend` | ★ 0 | ▼ quiet |
+| **ECHOA** | `echo-ai` | ★ 0 | ▼ quiet |
+| **ECHO** | `echo-` | ★ 0 | ▼ quiet |
 
-- Built an end-to-end platform covering POS, KOT/KDS, inventory ledger, procurement (indent to PO to GRN to bill), recipe costing, CRM, reservations, finance and reporting.
+**Sectors:** [RESTORA](#) · [LMS](#) · [AEGIS](#) · [ECHO AI](#) · [ECHO](#)
+
+---
+
+### ▲ SECTOR ALLOCATION
+
+```text
+TypeScript  ████████████████████████████████████████████████░░  95%
+JavaScript  ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  3%
+CSS         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  2%
+```
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=snehitdesu&layout=compact&hide_border=true&theme=midnight-purple)
+
+---
+
+### ▲ VOLUME · 26 WEEKS
+
+![Contribution graph](https://ghchart.rshah.org/snehitdesu)
+
+```text
+UP DAYS IN A ROW   1 day
+BEST RUN           10 days
+VOLUME THIS YEAR   382
+```
+
+---
+
+### ▲ EXPERIENCE
+
+**Solo Developer — RESTORA · 2026**
+- Built an end-to-end platform covering POS, KOT/KDS, inventory ledger, procurement (indent → PO → GRN → bill), recipe costing, CRM, reservations, finance and reporting.
 - Secured first real customer: a hotel accepted the solution.
 - Implemented RBAC, rate limiting, idempotent payment flows and audit logs.
 
-**Solo Developer — AEGIS** · 2026
-
+**Solo Developer — AEGIS · 2026**
 - Built a security engine that runs controlled attack campaigns on AI agents.
 - Verifies findings with evidence, chains attacks, retests fixes and generates reports.
 - Designed a backend-authoritative operator architecture.
 - Core engine covered by a 339-test automated suite.
 
-**Solo Developer — ECHO** · 2026
-
+**Solo Developer — ECHO · 2026**
 - Built a Mentimeter/Kahoot-style platform with real-time live quizzes using Socket.IO.
 - Integrated a RAG-based AI tutor using pgvector.
 - Implemented TOTP 2FA with AES-256-GCM encryption.
 
-**Cognee Hackathon — DevSage** · 2026
-
+**Cognee Hackathon — DevSage · 2026**
 - Built a fully local code-audit agent with persistent knowledge-graph memory and no paid APIs.
 
-**In Development — Editly** · 2026
-
+**In Development — Editly · 2026**
 - Architected an orchestrator and connector design with a Redis/BullMQ job queue so AI and media providers can be swapped without code changes.
 
-**Vibecraft Hackathon — FrictionSense AI** · 2026
-
+**Vibecraft Hackathon — FrictionSense AI · 2026**
 - Built an AI system that detects hidden friction behind procrastination, including clarity, scale, fear, energy and context.
 
 ---
 
-## Education
+### ▲ EDUCATION
 
-- B.Tech in Computer Science and Engineering — SRM University AP, Amaravati, Andhra Pradesh (2025 – Present).
-- CGPA: 9.2/10.
-
----
-
-## Projects
-
-- **RESTORA — Restaurant & Hotel Operating System:** Built an end-to-end platform covering POS, KOT/KDS, inventory, procurement, recipe costing, CRM, reservations, finance and reporting.
-- **AEGIS — Autonomous AI Red-Team Platform:** Built a security engine for controlled AI-agent attack campaigns, evidence verification and automated retesting.
-- **ECHO — AI Classroom Quiz Platform:** Built real-time quizzes, a RAG-based AI tutor and secure authentication.
-- **DevSage — AI Code Auditing Agent:** Built a local code-audit agent with persistent knowledge-graph memory.
-- **Editly — AI Video Editor:** Architected a modular orchestrator and connector-based system.
-- **FrictionSense AI:** Built an AI productivity system that identifies procrastination blockers.
+- **B.Tech in Computer Science and Engineering**: SRM University AP, Amaravati, Andhra Pradesh (2025 – Present)
+- **CGPA:** 9.2/10
 
 ---
 
-<a href="https://github.com/snehitdesu">GitHub</a>
+### ▲ PROJECTS
 
-<p align="center">
-  <sub>Profile maintained by Snehit Desu.</sub>
-</p>
+- **RESTORA:** Restaurant & Hotel Operating System
+- **AEGIS:** Autonomous AI Red-Team Platform
+- **ECHO:** AI Classroom Quiz Platform
+- **DevSage:** AI Code Auditing Agent
+- **Editly:** AI Video Editor
+- **FrictionSense AI:** AI productivity system that identifies procrastination blockers
 
-<p align="center">
-  <sub>Stock dashboard sections powered by GitSkins.</sub>
-</p>
+---
 
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-snehitdesu-181717?logo=github)](https://github.com/snehitdesu)
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=snehitdesu&show_icons=true&hide_border=true&theme=midnight-purple)
+
+<sub>Profile maintained by Snehit Desu · Stock dashboard style</sub>
+
+</div>
